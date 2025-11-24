@@ -1,4 +1,4 @@
-var data = [
+var user = [
     {
       "id": 1,
       "forename": "Roy",
@@ -11,31 +11,31 @@ var data = [
     }
   ]
 
-export const getAllUser = () => data
+export const getAllUser = () => user
 
-export const getUserById = (id) => data.find(item => item.id === id)
+export const getUserById = (id) => user.find(item => item.id === id)
 
 export const createUser = (item) => {
-  const newId = data.length > 0 ? Math.max(...data.map(i => i.id)) + 1 : 1
+  const newId = user.length > 0 ? Math.max(...user.map(i => i.id)) + 1 : 1
   const newItem = { id: newId, ...item }
-  data.push(newItem)
+  user.push(newItem)
 }
 
 export const updateUser = (id, newItem) => {
-  const index = data.findIndex(i => i.id === id)
+  const index = user.findIndex(i => i.id === id)
   if (index === -1) throw new Error('Item not found')
-  data[index] = { id, ...newItem }
+  user[index] = { id, ...newItem }
 }
 
 export const deleteUser = (id) => {
-  const index = data.findIndex(i => i.id === id)
+  const index = user.findIndex(i => i.id === id)
   if (index === -1) throw new Error('Item not found')
-  data.splice(index, 1)
+  user.splice(index, 1)
 }
 
 export const searchUser = (term) => {
-  if (!term) return data
-  return data.filter(i =>
+  if (!term) return user
+  return user.filter(i =>
     i.forename &&
     i.forename.toLowerCase().includes(term.toLowerCase())
   )

@@ -8,9 +8,9 @@ Content-Type: application/json
 
 
 ###
-GET http://localhost:3000/data
-
-
+GET http://localhost:3000/user
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImprIiwiaWF0IjoxNzYzOTkyNjA0LCJleHAiOjE3NjM5OTYyMDR9.W__zaN1mCWpmQLl6zqxZfPdpJ6HGJGKiS-duRjeJv2o
+Accept: application/json
 ###
 GET http://localhost:3000/data/1
 
