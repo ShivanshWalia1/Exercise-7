@@ -1,0 +1,47 @@
+POST http://localhost:3000/data
+Content-Type: application/json
+
+{
+  "forename": "Ada",
+  "surname": "Lovelace"
+}
+
+
+###
+GET http://localhost:3000/data
+
+
+###
+GET http://localhost:3000/data/1
+
+
+###
+PUT http://localhost:3000/data/1
+Content-Type: application/json
+
+{
+  "forename": "Roy",
+  "surname": "Updated"
+}
+
+
+###
+DELETE http://localhost:3000/data/3
+
+
+###
+POST http://localhost:3000/data/search
+Content-Type: application/json
+
+{
+  "forename": "Roy"
+}
+
+###
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "username": "jk",
+  "password": "Sala"
+}
